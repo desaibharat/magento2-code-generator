@@ -9,3 +9,5 @@ mg2-codegen.phar
 /moduleTest
 
 docker-compose.yml
+config.bat
+node_modules
